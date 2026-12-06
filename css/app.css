@@ -339,3 +339,39 @@ body{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pair .btn{padding:0 10px}
 .vstill{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}.vstill img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;outline:1px solid #0000000f;outline-offset:-1px}
 .vnote{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--sunk);color:var(--ink)}
+
+/* ===== botões v3 ===== */
+.btn{transition-property:transform,background-color,box-shadow,color;transition-duration:.15s;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible,.chip:focus-visible,.head a:focus-visible,.head .lnk:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.sm svg{width:16px;height:16px}
+/* secundário: contorno fino sobre o cartão, sem bloco cinza */
+.btn.ghost{background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line),0 1px 2px #0000000a}
+.btn.ghost:active{background:var(--sunk)}
+/* terciário: só texto */
+.btn.txt{background:transparent;color:var(--mute);box-shadow:none;padding:0 10px}
+.btn.txt:active{background:var(--sunk)}
+.btn.soft{font-weight:700}
+.btn.soft:active{background:color-mix(in srgb,var(--accF) 18%,transparent)}
+/* ações do cabeçalho: pílula vermelha clara, compacta */
+.head a,.head .lnk{min-height:32px;padding:0 12px;border-radius:999px;background:color-mix(in srgb,var(--accF) 10%,transparent);color:var(--acc);font-size:13px;font-weight:700;white-space:nowrap;position:relative}
+.head a::before,.head .lnk::before{content:"";position:absolute;inset:-6px 0}
+.head h2{min-width:0}
+/* filtros: menores, contorno fino; selecionado em tinta */
+.chip{min-height:36px;padding:0 13px;font-size:14px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);transition-property:background-color,color,box-shadow,transform}
+.chip:active{transform:scale(.96)}
+.chip.on{background:var(--ink);color:var(--paper);box-shadow:none}
+.chip .dot{width:8px;height:8px}
+.chips{gap:8px}
+.chips.even .chip{background:var(--sunk);box-shadow:none;min-height:40px}
+/* refeições: ações mais leves */
+.mact{margin-top:8px;gap:4px}
+.mact .btn{min-height:36px}
+/* fases no topo do treino: informação, não botão */
+.phases{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:2px;max-width:360px}
+.phases li{display:flex;justify-content:space-between;gap:12px;padding:7px 12px;border-radius:10px;font-size:14px;color:#ffffff8c}
+.phases li b{font-weight:650}
+.phases li.on{background:#ffffff14;color:#fff}
+.phases li.on span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accF);margin-right:8px;vertical-align:1px}
+input[type=checkbox]{accent-color:var(--accF)}
