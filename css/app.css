@@ -293,3 +293,47 @@ body{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
 .vshort{aspect-ratio:9/16;width:auto;height:min(72vh,calc((100vw - 40px)*16/9));max-width:100%;margin:12px auto 0;background:#15171c}
 .vshort iframe{inset:0;top:0;width:100%;height:100%;aspect-ratio:auto;transform:none}
 .vshort.h iframe{left:50%;width:auto;height:100%;aspect-ratio:16/9;transform:translateX(-50%)}
+
+/* ===== botões e organização v2 ===== */
+.btn{min-height:48px;border-radius:14px;padding:0 18px;font-size:15.5px}
+.btn.sm{min-height:38px;border-radius:12px;padding:0 14px;font-size:14px}
+.btn.wide{width:100%}
+.btn.soft{background:color-mix(in srgb,var(--accF) 11%,transparent);color:var(--acc);box-shadow:none}
+.btn.ghost{background:var(--sunk);color:var(--ink)}
+.stage .btn{border-radius:16px}
+.li>.btn.sm{min-width:76px;flex:none}
+@media (hover:hover){.btn:hover{filter:brightness(1.06)}.btn.ghost:hover,.btn.soft:hover{filter:brightness(.97)}}
+/* links de cabeçalho viram pílulas tocáveis */
+.head{align-items:center;margin-bottom:12px}
+.head a,.head .lnk{display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border-radius:999px;background:var(--sunk);color:var(--ink);font-size:13px;font-weight:650;text-decoration:none}
+.head a:active,.head .lnk:active{transform:scale(.96)}
+/* linha do tempo: texto mais curto e alinhado */
+.tl .li{gap:12px;align-items:center}
+.tl time{font-size:17px;width:46px;color:var(--mute)}
+.tl .s{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tl .t .sm{font-weight:600}
+/* sub-bloco dentro de cartão */
+.sub{margin-top:16px;padding-top:14px;box-shadow:0 -1px 0 var(--line)}
+.chips.even{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.chips.even .chip{justify-content:center}
+/* checklist em blocos */
+.togs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tog{display:flex;align-items:center;gap:10px;min-height:60px;padding:10px 12px;border:0;border-radius:16px;background:var(--sunk);text-align:left;font-weight:650;font-size:14px;line-height:1.25;cursor:pointer;color:var(--ink);transition-property:background-color,transform;transition-duration:.15s}
+.tog:active{transform:scale(.97)}
+.tog small{display:block;font-weight:500;font-size:12px;color:var(--mute);margin-top:2px}
+.tog .check{width:26px;height:26px;border-width:2px}
+.tog.on{background:color-mix(in srgb,var(--accF) 10%,var(--sunk))}
+.tog.auto{cursor:default}
+/* sugestões do coach */
+.sugg{display:flex;flex-direction:column;border-radius:16px;background:var(--sunk);overflow:hidden}
+.sugg button{display:flex;align-items:center;gap:10px;min-height:52px;padding:10px 14px;border:0;background:transparent;text-align:left;font-weight:600;font-size:14.5px;color:var(--ink);cursor:pointer;box-shadow:0 -1px 0 var(--line)}
+.sugg button:first-child{box-shadow:none}
+.sugg button span{flex:1}.sugg button:active{background:var(--line)}
+/* progresso: grades mais compactas */
+.badges{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.badge{padding:12px 4px 10px;font-size:12px;border-radius:14px}
+.badge svg{width:34px;height:34px;margin-bottom:6px}
+.badge:not(.on){opacity:.7}
+.heat{max-width:300px;gap:3px}.heat i{border-radius:3px}
+.tl .s b{color:var(--ink);font-weight:650}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pair .btn{padding:0 10px}
