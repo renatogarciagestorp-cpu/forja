@@ -383,3 +383,30 @@ input[type=checkbox]{accent-color:var(--accF)}
 .li.wk.today{margin:0 -12px;padding-left:12px;padding-right:12px;border-radius:14px;background:color-mix(in srgb,var(--accF) 8%,var(--surface));box-shadow:none}
 .li.wk.today+.li{box-shadow:none}
 .li.wk.today b{color:var(--acc)}
+
+/* ===== apresentação v5 ===== */
+/* ações de cabeçalho: texto em destaque, sem fundo */
+.head a,.head .lnk{background:none;padding:0 2px;min-height:36px;font-size:15px;font-weight:650;color:var(--acc);gap:4px}
+.head a::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);margin-left:2px}
+.head a:active,.head .lnk:active{opacity:.6;transform:none}
+/* semana: hoje marcado sem bloco colorido */
+.li.wk.today{margin:0;padding-left:0;padding-right:0;background:none}
+.li.wk.today .grow .s{display:inline-flex;align-items:center;padding:2px 9px;border-radius:999px;background:var(--accF);color:#fff;font-weight:700;font-size:12px;margin-top:3px}
+/* refeições */
+.meals{display:flex;flex-direction:column}
+.meal{padding:12px 0;box-shadow:0 -1px 0 var(--line)}
+.meal:first-child{box-shadow:none;padding-top:4px}
+.mh{display:flex;align-items:center;gap:12px}
+.mh b{display:block;font-size:16.5px;font-weight:700;letter-spacing:-.01em}
+.mh .sm{display:block;margin-top:1px}
+.meal:not(.has) .mh .sm{color:var(--mute)}
+.madd{flex:none;width:40px;height:40px;border-radius:50%;border:0;display:grid;place-items:center;background:var(--accF);color:#fff;cursor:pointer;box-shadow:0 4px 12px -6px var(--accF);transition-property:transform;transition-duration:.15s}
+.madd:active{transform:scale(.92)}
+.madd svg{width:20px;height:20px}
+.meal:not(.has) .madd{background:color-mix(in srgb,var(--accF) 11%,transparent);color:var(--acc);box-shadow:none}
+.mi{display:flex;align-items:center;gap:10px;padding:8px 0 0}
+.mi .t{font-weight:550;font-size:15px}.mi .s{font-size:13px;color:var(--mute)}
+.mcopy{margin-top:8px;display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border:0;border-radius:999px;background:var(--sunk);color:var(--ink);font-weight:600;font-size:13.5px;cursor:pointer}
+.mcopy svg{width:15px;height:15px}
+.chips.even .chip{background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);font-weight:650}
+.chips.even .chip:active{background:var(--sunk)}
