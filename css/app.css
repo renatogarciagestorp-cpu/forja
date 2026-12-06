@@ -483,3 +483,12 @@ input[type=checkbox]{accent-color:var(--accF)}
 .sess .sets .check{width:44px;height:44px}
 .sess .sets .check svg{width:22px;height:22px}
 .sess .sets input{min-height:48px;font-size:19px;font-weight:650;text-align:center}
+
+/* ===== carga por exercício ===== */
+.dl{margin-bottom:14px;padding:12px 14px;border-radius:14px;background:color-mix(in srgb,var(--yellowF) 14%,var(--sunk))}
+.dl.on{background:color-mix(in srgb,var(--cobaltF) 10%,var(--sunk))}
+.dl b{display:block;font-size:15px}.dl p{margin:4px 0 10px;font-size:14px;color:var(--ink);text-wrap:pretty}
+.dl .btn.txt{padding:0;color:var(--acc)}
+.lg{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin:0 6px 0 0}
+.lg+ .lg,.sm .lg:not(:first-child){margin-left:12px}
+b.up{color:var(--greenF)}
