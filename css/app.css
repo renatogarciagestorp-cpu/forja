@@ -375,3 +375,11 @@ body{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
 .phases li.on{background:#ffffff14;color:#fff}
 .phases li.on span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accF);margin-right:8px;vertical-align:1px}
 input[type=checkbox]{accent-color:var(--accF)}
+
+/* ===== apresentação v4 ===== */
+.eqs{gap:6px}
+.eqs .tag{background:transparent;box-shadow:inset 0 0 0 1px var(--line);font-weight:550;font-size:13px;padding:5px 11px;white-space:normal}
+.li.wk.past .t{color:var(--mute);font-weight:550}
+.li.wk.today{margin:0 -12px;padding-left:12px;padding-right:12px;border-radius:14px;background:color-mix(in srgb,var(--accF) 8%,var(--surface));box-shadow:none}
+.li.wk.today+.li{box-shadow:none}
+.li.wk.today b{color:var(--acc)}
