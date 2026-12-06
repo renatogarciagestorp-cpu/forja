@@ -460,3 +460,26 @@ input[type=checkbox]{accent-color:var(--accF)}
 .sw input:checked+i::after{transform:translateX(18px)}
 .sw input:focus-visible+i{outline:2px solid var(--acc);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.sw i,.sw i::after{transition:none}}
+
+/* ===== resumo, aquecimento, modo treino ===== */
+.recap .rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px}
+.recap .rgrid b{display:block;font-size:24px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.recap .rgrid b small{font-size:14px;font-weight:600;color:var(--mute)}
+.recap .rgrid span{display:block;font-size:12.5px;color:var(--mute);margin-top:2px;line-height:1.25}
+.rgoal{margin-top:16px;padding:12px 14px;border-radius:14px;background:color-mix(in srgb,var(--accF) 8%,var(--sunk))}
+.rgoal span{display:block;font-size:12.5px;font-weight:700;color:var(--acc)}
+.rgoal p{margin:3px 0 0;font-weight:550;font-size:14.5px;text-wrap:pretty}
+.wbtn{margin-top:10px;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:0;border-radius:999px;background:color-mix(in srgb,var(--accF) 11%,transparent);color:var(--acc);font-weight:700;font-size:13.5px;cursor:pointer}
+.wbtn svg{width:16px;height:16px}.wbtn:active{transform:scale(.96)}
+.warm{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.warm li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:14px;background:var(--sunk);flex-wrap:wrap}
+.warm li b{display:block;font-size:17px}.warm li span{font-size:13px;color:var(--mute)}
+.warm li.work{background:color-mix(in srgb,var(--accF) 10%,var(--sunk))}
+.plates{display:flex;align-items:center;gap:3px}
+.pl{display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:800;color:#fff;border-radius:5px;width:26px;height:40px;background:#2b2e36;font-variant-numeric:tabular-nums}
+.pl.p25{background:#d23a2e;height:46px}.pl.p20{background:#2f55c9;height:44px}.pl.p15{background:#d9a21b;height:40px}.pl.p10{background:#2f8f55;height:36px}
+.pl.p5{background:#e9e9ec;color:#15171c;height:30px;width:22px}.pl.p2_5{background:#15171c;height:26px;width:22px;font-size:9.5px}.pl.p1_25{background:#8a8f99;height:22px;width:20px;font-size:8.5px}
+/* modo treino: alvos maiores */
+.sess .sets .check{width:44px;height:44px}
+.sess .sets .check svg{width:22px;height:22px}
+.sess .sets input{min-height:48px;font-size:19px;font-weight:650;text-align:center}
