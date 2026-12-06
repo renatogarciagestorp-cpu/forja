@@ -338,3 +338,4 @@ body{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
 .tl .s b{color:var(--ink);font-weight:650}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pair .btn{padding:0 10px}
 .vstill{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}.vstill img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;outline:1px solid #0000000f;outline-offset:-1px}
+.vnote{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--sunk);color:var(--ink)}
